@@ -3,9 +3,9 @@
 ECE @ Western University · [sharibmasum.ca](https://sharibmasum.ca) · [LinkedIn](https://linkedin.com/in/sharibmasum) · [smasum@uwo.ca](mailto:smasum@uwo.ca)
 
 ### Currently
-- Co-developing [**NanoNPU**](https://github.com/nanonpu/nanonpu) — RV32I SoC, neural accelerator on Artix-7 FPGA & LLVM INT8 compiler (`93.58%` MNIST in `12.4 KiB`, `38/38` RISC-V tests)
-- Building an [**LLM Inference Engine**](https://github.com/sharibmasum/LLMInferenceEngine) — zero-Python C++/CUDA runtime for `TinyLlama-1.1B` targeting Tesla T4 DRAM roofline
-- IBM-Z & Quantum PM @ **Western Cyber Society** — leading 3 teams (15 devs) on mainframe & Qiskit projects
+- Co-developing [**NanoNPU**](https://github.com/nanonpu/nanonpu) - RV32I SoC, neural accelerator on Artix-7 FPGA & LLVM INT8 compiler (`93.58%` MNIST in `12.4 KiB`, `38/38` RISC-V tests)
+- Building an [**LLM Inference Engine**](https://github.com/sharibmasum/LLMInferenceEngine) - zero-Python C++/CUDA runtime for `TinyLlama-1.1B` targeting Tesla T4 DRAM roofline
+- IBM-Z & Quantum PM @ **Western Cyber Society** - leading 3 teams (15 devs) on mainframe & Qiskit projects
 - Prev: SWE Intern @ **Goodself** · Full Stack Dev @ **Scient Solutions**
 
 ### Selected Projects
